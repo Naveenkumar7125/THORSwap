@@ -1,0 +1,132 @@
+/* src/components/NavigationBar.css */
+
+.navbar {
+  /* 👇 CHANGED: Added linear-gradient background */
+  background: linear-gradient(to right, #4f46e5, #a855f7);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  padding: 1rem 1.5rem;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nav-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  /* 👇 CHANGED: Text color to white for contrast */
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  /* 👇 CHANGED: Text color to a light gray */
+  color: #e5e7eb; 
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  /* 👇 CHANGED: Hover color to pure white */
+  color: #ffffff; 
+}
+
+.mobile-menu-button {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  /* 👇 CHANGED: Icon color to white */
+  color: #ffffff;
+}
+
+.mobile-nav-links {
+  display: none;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  /* 👇 CHANGED: Mobile menu background to match gradient */
+  background: linear-gradient(to right, #4f46e5, #a855f7);
+}
+
+/* --- Responsive Styles --- */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-menu-button {
+    display: block;
+  }
+
+  .mobile-nav-links.active {
+    display: flex;
+  }
+}
+
+/* Add this to your styles/Navbar.css file */
+
+.enter-app-btn {
+  /* Styling for the button's appearance */
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6); /* Blue to purple gradient */
+  color: white;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  
+  /* This makes the hover effect smooth */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* This creates the hover effect */
+.enter-app-btn:hover {
+  /* Lifts the button up slightly */
+  transform: translateY(-3px);
+  
+  /* Adds a glowing shadow effect */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 6px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* ... your existing Navbar.css styles ...
+*/
+
+
+/* 👇 ADD THESE NEW STYLES AT THE END OF THE FILE 👇 */
+
+.enter-app-btn {
+  /* Styling for the button's appearance */
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6); /* Blue to purple gradient */
+  color: white;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  
+  /* This makes the hover effect smooth */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* This creates the hover effect */
+.enter-app-btn:hover {
+  /* Lifts the button up slightly */
+  transform: translateY(-3px);
+  
+  /* Adds a glowing shadow effect */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 6px 6px rgba(0, 0, 0, 0.2);
+}

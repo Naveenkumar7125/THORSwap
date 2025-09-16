@@ -1,0 +1,62 @@
+/* src/components/Home.css */
+
+.home-hero {
+  /* This creates the same gradient as the navbar */
+  background: linear-gradient(to right, #4f46e5, #a855f7);
+  
+  /* This makes the section fill most of the screen */
+  height: 90vh; 
+  
+  /* Flexbox properties to center the content */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  
+  /* Padding for spacing */
+  padding: 0 2rem;
+  
+  /* Text color for contrast */
+  color: #ffffff;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  max-width: 600px;
+  margin-bottom: 2rem;
+  color: #e5e7eb; /* Light gray for softer text */
+}
+
+.hero-cta-button {
+  background-color: #ffffff;
+  color: #4f46e5; /* Blue text to match the gradient */
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive font size for smaller screens */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+}
