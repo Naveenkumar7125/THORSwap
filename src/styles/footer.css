@@ -1,0 +1,119 @@
+/* Footer.css */
+
+/* Define your project's theme colors here. 
+  These are placeholders based on standard Tailwind naming.
+*/
+:root {
+  --color-card-bg: #ffffff;
+  --color-border: #e5e7eb;
+  --color-primary: #3b82f6;
+  --color-primary-foreground: #ffffff;
+  --color-card-foreground: #111827;
+  --color-muted-foreground: #6b7280;
+}
+
+.footer {
+  background-color: var(--color-card-bg);
+  border-top: 1px solid var(--color-border);
+  padding: 3rem 1rem; /* py-12 px-4 */
+}
+
+.footer-container {
+  max-width: 1280px; /* Standard container width */
+  margin: 0 auto;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Default for mobile */
+  gap: 2rem; /* gap-8 */
+}
+
+/* Media query for medium screens and up (md breakpoint in Tailwind) */
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* About/Logo Section */
+.footer-about .footer-logo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem; /* mb-4 */
+}
+
+/* This is a robust way to handle spacing between elements like Tailwind's space-x-* */
+.footer-about .footer-logo > :not([hidden]) ~ :not([hidden]) {
+  margin-left: 0.5rem; /* space-x-2 */
+}
+
+.logo-icon-wrapper {
+  width: 2rem; /* w-8 */
+  height: 2rem; /* h-8 */
+  background-color: var(--color-primary);
+  border-radius: 9999px; /* rounded-full */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-icon-text {
+  color: var(--color-primary-foreground);
+  font-weight: 700; /* font-bold */
+  font-size: 0.875rem; /* text-sm */
+}
+
+.logo-text {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: 700; /* font-bold */
+  color: var(--color-card-foreground);
+}
+
+.footer-tagline {
+  color: var(--color-muted-foreground);
+  font-size: 0.875rem; /* text-sm */
+}
+
+/* Link Columns */
+.footer-heading {
+  font-weight: 600; /* font-semibold */
+  color: var(--color-card-foreground);
+  margin-bottom: 1rem; /* mb-4 */
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.875rem; /* text-sm */
+}
+
+/* This handles the space-y-2 utility */
+.footer-list > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 0.5rem;
+}
+
+.footer-link {
+  color: var(--color-muted-foreground);
+  text-decoration: none;
+  transition: color 0.2s ease-in-out; /* transition-colors */
+}
+
+.footer-link:hover {
+  color: var(--color-card-foreground);
+}
+
+/* Copyright Section */
+.footer-copyright {
+  border-top: 1px solid var(--color-border);
+  margin-top: 2rem; /* mt-8 */
+  padding-top: 2rem; /* pt-8 */
+  text-align: center;
+}
+
+.footer-copyright p {
+  color: var(--color-muted-foreground);
+  font-size: 0.875rem; /* text-sm */
+  margin: 0;
+}
